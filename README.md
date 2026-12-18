@@ -1,5 +1,7 @@
 # Investment Business Case: Value & Risk
 
+**Current version:** 1.1 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+
 Build the case for one investment and score it on the two things a portfolio board cares about: how much it is worth, and how risky it is. The result is a clear recommendation and a value-risk map.
 
 A free tool from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**. No macros, licensed under CC BY 4.0.
@@ -42,3 +44,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | Version | Date | Notes |
 |---|---|---|
 | 1.0 | December 2026 | First release. |
+
+| 1.1 | 2026-12-17 | New VERSION section on the ReadMe (this one). |
